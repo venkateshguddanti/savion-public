@@ -4,6 +4,8 @@
 
 AI-powered knowledge capture and reminder system that turns saved content into an intelligent personal memory assistant.
 
+Play store link :https://play.google.com/store/apps/details?id=mobile.app.savion&hl=en_IN
+
 ---
 
 # Overview
